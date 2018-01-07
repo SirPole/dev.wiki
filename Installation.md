@@ -20,7 +20,7 @@ _Ubuntu users should use `zesty` (17.04) for apt sources, should they encounter 
 
 Add $USER to group docker using `sudo usermod -aG docker $USER`, so you can run it without `sudo`.
 
-Set GITHUB_KEY environment variables by editing your `~/.bash_profile`. Add `export GITHUB_KEY=<yourkey>`
+Set GITHUB_KEY environment variables by editing your `~/.bash_profile`. Add `export GITHUB_KEY=<yourkey>`.
 
 For optional cli tools, add path to `interpreters/unix` directory to `/etc/environment` or `~/.bash_profile` file. When run with `sudo`, they properly execute as root (should not be needed).
 
@@ -31,16 +31,15 @@ In docker settings, enable drive share for docker to be able to use mounted volu
 
 _Even if you have your projects on different partition, enable it for C: partition as well, since databases, ssh settings and caches are mounted to your home directory._
 
-You may also expose docker daemon without TLS, if you want phpstorm to be able to connect to it...
+You may also expose docker daemon without TLS, if you want phpstorm to be able to connect to it.
 
 Press `Win+X`, then select `System`, `Advanced system settings`, `Advanced` tab and `Environment variables` button at the bottom. Add new user environment variable GITHUB_KEY.
 
-For optional cli tools, add path to `interpreters/windows` directory to your PATH variable, follow [this tutorial](https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/)
+For optional cli tools, add path to `interpreters/windows` directory to your PATH variable, follow [this tutorial](https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/).
 
 # MacOS
 Install Docker for Mac according to [official docs](https://docs.docker.com/docker-for-mac/install/). It already comes with docker-compose.
 
-Set GITHUB_KEY environment variables by editing your `~/.bash_profile`. Add `export GITHUB_KEY=<yourkey>`
+Set GITHUB_KEY environment variables by editing your `~/.bash_profile`. Add `export GITHUB_KEY=<yourkey>`.
 
-For optional cli tools, add `export PATH="/path/to/cloned/repo/interpreters/unix:$PATH"` to `~/.bash_profile`
-**TODO enviroment variables**
+For optional cli tools, add `export PATH="/path/to/cloned/repo/interpreters/unix:$PATH"` to `~/.bash_profile`.
