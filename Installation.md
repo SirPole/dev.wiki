@@ -11,7 +11,7 @@ Optionaly, generate your [GitHub access token](https://github.com/settings/token
 
 &nbsp;
 
-If you wish to use familiar cli tools from your native shell, clone this repo and add `interpreters/<system>` directory to your PATH. All available tools are documented on [their own page](CLI Tools).
+If you wish to use familiar cli tools from your native shell, clone this repo and add `interpreters/<system>` directory to your PATH. All available tools are documented on [their own page](Commands-and-CLI-tools).
 
 # Linux
 Install Docker CE and docker-compose according to official docs ([Ubuntu](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/), [Debian](https://docs.docker.com/engine/installation/linux/docker-ce/debian/), [Fedora](https://docs.docker.com/engine/installation/linux/docker-ce/fedora/), [CentOS](https://docs.docker.com/engine/installation/linux/docker-ce/centos/)). 
