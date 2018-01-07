@@ -9,6 +9,10 @@ Set this key to your accounts on [GitHub](https://github.com/settings/keys) and 
 
 Optionaly, generate your [GitHub access token](https://github.com/settings/tokens). Although it's not required, you may find yourself unable to download composer packages when Github's API limit is reached.
 
+&nbsp;
+
+If you wish to use familiar cli tools from your native shell, clone this repo and add `interpreters/<system>` directory to your PATH. All available tools are documented on [their own page](CLI Tools).
+
 # Linux
 Install docker and docker-compose according to official docs. 
 
@@ -17,6 +21,8 @@ _Ubuntu users should use `zesty` (17.04) for apt sources, should they encounter 
 Add $USER to group docker using `sudo usermod -aG docker $USER`, so you can run it without `sudo`.
 
 Set GITHUB_KEY environment variables by editing your `~/.bashrc`. Add `export GITHUB_KEY=<yourkey>`
+
+For optional cli tools, add `interpreters/unix` directory to `etc/environment` file. When run with `sudo`, they properly execute as root (should not be needed).
 
 # Windows
 Install docker according to official docs. It already comes with docker-compose.
@@ -29,7 +35,9 @@ You may also expose docker daemon without TLS, if you want phpstorm to be able t
 
 Press `Win+X`, then select `System`, `Advanced system settings`, `Advanced` tab and `Environment variables` button at the bottom. Add new user environment variable GITHUB_KEY.
 
+For optional cli tools, `interpreters/windows` to your PATH variable, follow [this tutorial](https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/)
+
 # MacOS
 Install docker and docker-compose according to official docs.
 
-**TODO [help needed] env vars and others**
+**TODO enviroment variables, commands**
