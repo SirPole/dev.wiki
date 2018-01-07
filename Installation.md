@@ -14,18 +14,18 @@ Optionaly, generate your [GitHub access token](https://github.com/settings/token
 If you wish to use familiar cli tools from your native shell, clone this repo and add `interpreters/<system>` directory to your PATH. All available tools are documented on [their own page](CLI Tools).
 
 # Linux
-Install docker and docker-compose according to official docs. 
+Install Docker CE and docker-compose according to official docs ([Ubuntu](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/), [Debian](https://docs.docker.com/engine/installation/linux/docker-ce/debian/), [Fedora](https://docs.docker.com/engine/installation/linux/docker-ce/fedora/), [CentOS](https://docs.docker.com/engine/installation/linux/docker-ce/centos/)). 
 
 _Ubuntu users should use `zesty` (17.04) for apt sources, should they encounter issues during install._
 
 Add $USER to group docker using `sudo usermod -aG docker $USER`, so you can run it without `sudo`.
 
-Set GITHUB_KEY environment variables by editing your `~/.bashrc`. Add `export GITHUB_KEY=<yourkey>`
+Set GITHUB_KEY environment variables by editing your `~/.bash_profile`. Add `export GITHUB_KEY=<yourkey>`
 
-For optional cli tools, add `interpreters/unix` directory to `etc/environment` file. When run with `sudo`, they properly execute as root (should not be needed).
+For optional cli tools, add path to `interpreters/unix` directory to `/etc/environment` or `~/.bash_profile` file. When run with `sudo`, they properly execute as root (should not be needed).
 
 # Windows
-Install docker according to official docs. It already comes with docker-compose.
+Install Docker for Windows according to [official docs](https://docs.docker.com/docker-for-windows/install/). It already comes with docker-compose.
 
 In docker settings, enable drive share for docker to be able to use mounted volumes. 
 
@@ -35,9 +35,12 @@ You may also expose docker daemon without TLS, if you want phpstorm to be able t
 
 Press `Win+X`, then select `System`, `Advanced system settings`, `Advanced` tab and `Environment variables` button at the bottom. Add new user environment variable GITHUB_KEY.
 
-For optional cli tools, `interpreters/windows` to your PATH variable, follow [this tutorial](https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/)
+For optional cli tools, add path to `interpreters/windows` directory to your PATH variable, follow [this tutorial](https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/)
 
 # MacOS
-Install docker and docker-compose according to official docs.
+Install Docker for Mac according to [official docs](https://docs.docker.com/docker-for-mac/install/). It already comes with docker-compose.
 
-**TODO enviroment variables, commands**
+Set GITHUB_KEY environment variables by editing your `~/.bash_profile`. Add `export GITHUB_KEY=<yourkey>`
+
+For optional cli tools, add `export PATH="/path/to/cloned/repo/interpreters/unix:$PATH"` to `~/.bash_profile`
+**TODO enviroment variables**
