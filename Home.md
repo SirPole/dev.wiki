@@ -1,7 +1,7 @@
 # ant-dev
 Docker environment for running antcms
 
-Comes with [Apache](https://httpd.apache.org/), [php](https://secure.php.net/), [MySQL](https://www.mysql.com/), [phpMyAdmin](https://www.phpmyadmin.net/), [Composer](https://getcomposer.org/) and [Node.js](https://nodejs.org/) with [npm](https://npmjs.com/).
+Comes with [Apache](https://httpd.apache.org/), [php](https://secure.php.net/), [MySQL](https://www.mysql.com/), [phpMyAdmin](https://www.phpmyadmin.net/), [Composer](https://getcomposer.org/) and [Node.js](https://nodejs.org/).
 
 Uses [.bashrc](https://www.linuxquestions.org/questions/linux-general-1/ultimate-prompt-and-bashrc-file-4175518169/) created by jeffguy77, thanks!
 
@@ -11,9 +11,7 @@ Uses [.bashrc](https://www.linuxquestions.org/questions/linux-general-1/ultimate
 3. [Commmands and CLI tools](3.-Commands-and-CLI-tools)
 
 # Disclaimer
-This repository and docker image are used solely for local development at my company with specific use case.
-
-Although this environment might work for your use case as well (since you can omit the github key), I can't provide warranty of any sorts for you.
+This repository and docker image are used solely for local development at my company with specific use case. Although this environment might work for your use case as well, I can't provide warranty of any sorts for you.
 
 ***
 
