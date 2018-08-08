@@ -9,6 +9,7 @@ Uses [.bashrc](https://www.linuxquestions.org/questions/linux-general-1/ultimate
 1. [Installation](1.-Installation)
 2. [Container overview](2.-Container-overview)
 3. [Commmands and CLI tools](3.-Commands-and-CLI-tools)
+3. [Troubleshooting](4.-Troubleshooting)
 
 # Disclaimer
 This repository and docker image are used solely for local development at my company with specific use case. Although this environment might work for your use case as well, I can't provide warranty of any sorts for you.
